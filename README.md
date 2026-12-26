@@ -40,7 +40,11 @@ The same command is available as `omarchy-theme-install https://github.com/Donni
 
 ## Wallpaper
 
-`backgrounds/omotenashi.png` is the Omotenashi brand image from the source repo (`assets/omotenashi.png`, 1536×1024).
+Three 16:9 wallpapers (1280×720), cycled in this order:
+
+1. `backgrounds/01-omotenashi-washi.jpg`: handmade washi paper with the Omotenashi `お` sigil and vermilion dot.
+2. `backgrounds/02-miyajima-dawn.jpg`: the great torii of Miyajima at dawn, standing in mist.
+3. `backgrounds/03-kyoto-engawa.jpg`: a sunlit Kyoto engawa looking out on a red maple.
 
 ## License
 
