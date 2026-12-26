@@ -1,0 +1,33 @@
+# Omotenashi (light) — washi paper, sumi ink, vermilion.
+# Palette source: OM-SPEC-105 tokens in app/app.css of https://forge.smol.ai/red/omotenashi
+mode = "light"
+
+accent = "#c73e2b"
+selection = "#e5dfd0"
+muted = "#8b7d6b"
+
+background = "#f5f0e8"
+dark_background = "#f3eee4"
+darker_background = "#e9e2d6"
+lighter_background = "#faf7f0"
+
+foreground = "#2c2416"
+dark_foreground = "#6b5f4e"
+light_foreground = "#4f4536"
+bright_foreground = "#1f1b14"
+
+red = "#c73e2b"
+yellow = "#815f18"
+orange = "#a83222"
+green = "#2f6b45"
+cyan = "#365f5a"
+blue = "#3e5872"
+magenta = "#6b4c60"
+brown = "#6b5f4e"
+
+bright_red = "#a83222"
+bright_yellow = "#6f5014"
+bright_green = "#27593a"
+bright_cyan = "#2f4d59"
+bright_blue = "#34506a"
+bright_magenta = "#5f4154"
